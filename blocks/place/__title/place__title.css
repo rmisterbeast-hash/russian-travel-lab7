@@ -1,0 +1,20 @@
+.place__title {
+  grid-area: title;
+  margin: 0;
+  font-size: 72px;
+  line-height: 1.0556;
+  font-weight: 900;
+}
+@media (max-width: 1023px) {
+  .place__title {
+    font-size: 42px;
+    line-height: 1.095;
+  }
+}
+@media (max-width: 767px) {
+  .place__title {
+    margin: 0 16px;
+    font-size: 32px;
+    line-height: 1.09;
+  }
+}

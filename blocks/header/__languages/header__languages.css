@@ -1,0 +1,13 @@
+.header__languages {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin: 0;
+  padding: 0 0 6px;
+  list-style: none;
+}
+@media (max-width: 767px) {
+  .header__languages {
+    padding-bottom: 8px;
+  }
+}

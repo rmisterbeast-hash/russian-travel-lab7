@@ -1,0 +1,33 @@
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 48px;
+  padding-top: 92px;
+}
+@media (max-width: 1279px) {
+  .photo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+@media (max-width: 1023px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0 24px;
+    padding-top: 88px;
+  }
+}
+@media (max-width: 767px) {
+  .photo-grid {
+    margin: 0 16px;
+    padding-top: 64px;
+  }
+}
+@media (max-width: 425px) {
+  .photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}

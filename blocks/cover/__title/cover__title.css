@@ -1,0 +1,20 @@
+.cover__title {
+  max-width: 560px;
+  margin: 0;
+  font-size: 72px;
+  line-height: 1.0556;
+  font-weight: 900;
+}
+@media (max-width: 767px) {
+  .cover__title {
+    max-width: 100%;
+    font-size: clamp(32px, 8vw, 56px);
+    line-height: 1.09;
+  }
+}
+@media (max-width: 425px) {
+  .cover__title {
+    max-width: 288px;
+    font-size: 32px;
+  }
+}
